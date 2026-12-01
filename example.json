@@ -1,0 +1,63 @@
+{
+  "request": {
+    "proofs": [
+      {
+        "id": "cover",
+        "revision": 2,
+        "reviewers": [
+          "art",
+          "editor"
+        ]
+      },
+      {
+        "id": "text",
+        "revision": 1,
+        "reviewers": [
+          "editor"
+        ]
+      }
+    ],
+    "reviews": [
+      {
+        "proof": "cover",
+        "reviewer": "art",
+        "revision": 1,
+        "decision": "approved"
+      },
+      {
+        "proof": "cover",
+        "reviewer": "editor",
+        "revision": 2,
+        "decision": "changes_requested"
+      },
+      {
+        "proof": "text",
+        "reviewer": "editor",
+        "revision": 1,
+        "decision": "approved"
+      }
+    ]
+  },
+  "result": {
+    "ready": [
+      "text"
+    ],
+    "blocked": [
+      {
+        "id": "cover",
+        "missing": [
+          "art"
+        ],
+        "changes_requested": [
+          "editor"
+        ]
+      }
+    ],
+    "ignored_reviews": [
+      {
+        "row": 1,
+        "reason": "outdated_revision"
+      }
+    ]
+  }
+}
